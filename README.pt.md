@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Versão: 0.1.0-alpha.1 · Última atualização: 13.11.2026
+Versão: 0.1.0-alpha.1 · Última atualização: 2026-11-22
 
 🌐 https://exif-curat.chiuta.ro
 
