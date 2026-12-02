@@ -27,7 +27,7 @@ Escrita a partir de especificações públicas e manuais; não foi copiado códi
 
 ## Licença
 
-MIT — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Apoio
 

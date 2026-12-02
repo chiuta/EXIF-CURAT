@@ -27,7 +27,7 @@ Written from public specifications and textbooks; no third-party source code is 
 
 ## License
 
-MIT — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Support
 

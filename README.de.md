@@ -27,7 +27,7 @@ Geschrieben nach öffentlichen Spezifikationen und Lehrbüchern; es wurde kein f
 
 ## Lizenz
 
-MIT — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Unterstützung
 

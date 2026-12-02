@@ -27,7 +27,7 @@ Scrisă pornind de la specificații publice și manuale; nu s-a copiat cod surs�
 
 ## Licență
 
-MIT — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Sprijin
 

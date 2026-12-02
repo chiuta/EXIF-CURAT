@@ -27,7 +27,7 @@ Lisez `CONTRIBUTING.md`, choisissez une tâche étiquetée `good first issue` da
 
 ## Licence
 
-MIT — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Soutien
 

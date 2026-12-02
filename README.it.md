@@ -27,7 +27,7 @@ Scritta a partire da specifiche pubbliche e manuali; nessun codice sorgente di t
 
 ## Licenza
 
-MIT — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Sostegno
 
