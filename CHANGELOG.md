@@ -4,6 +4,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 
 ## [Unreleased]
 
+### Added
+- Presentation page: canonical address, Open Graph address/site/locale, `twitter:card`, referrer policy, a longer meta description and a `SoftwareApplication` JSON-LD block; `robots.txt` and `sitemap.xml`.
+
 ### Fixed
 - The presentation page (`index.html`) ran without its own script: the page script had changed but its SHA-256 hash in the Content-Security-Policy `<meta>` had not, so browsers refused to run it (no language switch, no theme switch, no task list). The hash matches the script again.
 
