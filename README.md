@@ -2,6 +2,9 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **PRE-ALPHA:** PRE-ALPHA: this project does NOT remove metadata completely. Only an early skeleton exists, and it handles JPEG only: it drops the Exif/XMP (APP1) and IPTC (APP13) segments, comments and trailing data, but keeps the ICC profile and every other segment (some of which can still carry identifying data). PNG, WebP, HEIC, TIFF, PDF, Office and video files are not handled, and the result is not verified by a re-scan. Do not use it to anonymise files: a false sense of safety is worse than no tool.
+
 Version: 0.1.0-alpha.1 · Last updated: 2026-11-22
 
 🌐 https://exif-curat.chiuta.ro

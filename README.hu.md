@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
+<!-- p0-notice -->
+> **PRE-ALFA:** PRE-ALFA: ez a projekt NEM távolítja el teljesen a metaadatokat. Csak egy korai váz létezik, amely kizárólag JPEG-et kezel: eltávolítja az Exif/XMP (APP1) és IPTC (APP13) szegmenseket, a megjegyzéseket és a záró adatokat, de megtartja az ICC-profilt és az összes többi szegmenst (egyesek még hordozhatnak azonosító adatot). A PNG, WebP, HEIC, TIFF, PDF, Office és videófájlok nincsenek kezelve, az eredményt pedig nem ellenőrzi újraszkennelés. Ne használja fájlok anonimizálására: a hamis biztonságérzet rosszabb, mint az eszköz hiánya.
+
 Verzió: 0.1.0-alpha.1 · Utolsó frissítés: 2026-11-22
 
 🌐 https://exif-curat.chiuta.ro

@@ -2,6 +2,9 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **PRE-ALPHA:** PRE-ALPHA: acest proiect NU elimină complet metadatele. Există doar un schelet timpuriu, care tratează doar JPEG: elimină segmentele Exif/XMP (APP1) și IPTC (APP13), comentariile și datele de după final, dar păstrează profilul ICC și toate celelalte segmente (unele pot încă purta date identificatoare). PNG, WebP, HEIC, TIFF, PDF, Office și video nu sunt tratate, iar rezultatul nu e verificat printr-o re-scanare. Nu-l folosi pentru anonimizarea fișierelor: o falsă siguranță e mai rea decât lipsa unui instrument.
+
 Versiune: 0.1.0-alpha.1 · Ultima actualizare: 2026-11-22
 
 🌐 https://exif-curat.chiuta.ro

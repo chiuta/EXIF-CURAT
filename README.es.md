@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **PRE-ALFA:** PRE-ALFA: este proyecto NO elimina completamente los metadatos. Solo existe un esqueleto inicial, limitado a JPEG: quita los segmentos Exif/XMP (APP1) e IPTC (APP13), los comentarios y los datos finales, pero conserva el perfil ICC y los demás segmentos (algunos pueden aún contener datos identificativos). PNG, WebP, HEIC, TIFF, PDF, Office y vídeo no se tratan, y el resultado no se verifica con un nuevo análisis. No lo uses para anonimizar archivos: una falsa sensación de seguridad es peor que no tener herramienta.
+
 Versión: 0.1.0-alpha.1 · Última actualización: 2026-11-22
 
 🌐 https://exif-curat.chiuta.ro
