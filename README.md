@@ -35,9 +35,17 @@ Checked locally on 2026-12-18 with Rust 1.97.0 (stable):
 - `cargo fmt --all --check` — passes
 - `cargo clippy --workspace --all-targets -- -D warnings` — passes
 - `cargo test --workspace` — passes
-- `cargo audit` — not run (tool not installed in the build environment); Dependabot watches Cargo and GitHub Actions dependencies weekly.
+- `cargo audit` — passes (0 vulnerabilities), see "Audit dependențe / Dependency audit" below; Dependabot also watches Cargo and GitHub Actions dependencies weekly.
 
 Report vulnerabilities privately, see [SECURITY.md](SECURITY.md).
+
+## Audit dependențe / Dependency audit
+
+Checked on 2026-12-18 with `cargo audit` 0.23.0 against the RustSec advisory database (1662 advisories, `advisory-db` commit `d1dd20e`):
+
+- `cargo audit -f Cargo.lock` — **0 vulnerabilities, 0 warnings** (exit code 0).
+- 2 crates scanned: the workspace's own `exif-curat-core` and `exif-curat-cli`. `Cargo.lock` holds no crates.io or git dependencies, so there was nothing to update (`cargo update` was not needed) and no major upgrade is pending.
+- The result covers the current `Cargo.lock` only: re-run `cargo audit -f Cargo.lock` whenever a dependency is added or updated.
 
 ## License
 
