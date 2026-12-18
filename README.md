@@ -28,6 +28,17 @@ Read `CONTRIBUTING.md`, pick a task labelled `good first issue` from `docs/issue
 
 Written from public specifications and textbooks; no third-party source code is copied (see `CLEANROOM.md`).
 
+## Calitate și securitate / Quality and security
+
+Checked locally on 2026-12-18 with Rust 1.97.0 (stable):
+
+- `cargo fmt --all --check` — passes
+- `cargo clippy --workspace --all-targets -- -D warnings` — passes
+- `cargo test --workspace` — passes
+- `cargo audit` — not run (tool not installed in the build environment); Dependabot watches Cargo and GitHub Actions dependencies weekly.
+
+Report vulnerabilities privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
