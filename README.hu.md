@@ -28,6 +28,15 @@ Olvasd el a `CONTRIBUTING.md` fájlt, válassz egy `good first issue` címkéjű
 
 Nyilvános specifikációk és tankönyvek alapján íródott; harmadik fél forráskódját nem másoltuk (lásd `CLEANROOM.md`).
 
+<!-- fff:quality:start -->
+## Minőség és biztonság
+
+- **Sebezhetőségek jelentése:** lásd a `SECURITY.md` fájlt.
+- **Függőségfrissítések:** a Dependabot be van kapcsolva (`.github/dependabot.yml`).
+
+A legutóbbi ellenőrzések (formázás, linting, tesztek, függőségi audit) részletei a fő README-ben találhatók.
+<!-- fff:quality:end -->
+
 ## Licenc
 
 Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).

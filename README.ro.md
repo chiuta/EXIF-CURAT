@@ -28,6 +28,15 @@ Citește `CONTRIBUTING.md`, alege o sarcină etichetată `good first issue` din 
 
 Scrisă pornind de la specificații publice și manuale; nu s-a copiat cod sursă de la terți (vezi `CLEANROOM.md`).
 
+<!-- fff:quality:start -->
+## Calitate și securitate
+
+- **Raportarea vulnerabilităților:** vezi `SECURITY.md`.
+- **Actualizări ale dependențelor:** Dependabot este activat (`.github/dependabot.yml`).
+
+Detaliile ultimelor verificări (formatare, linting, teste, audit al dependențelor) se găsesc în README-ul principal.
+<!-- fff:quality:end -->
+
 ## Licență
 
 Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).

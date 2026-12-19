@@ -28,6 +28,15 @@ Lisez `CONTRIBUTING.md`, choisissez une tâche étiquetée `good first issue` da
 
 Écrite à partir de spécifications publiques et de manuels ; aucun code source tiers n'a été copié (voir `CLEANROOM.md`).
 
+<!-- fff:quality:start -->
+## Qualité et sécurité
+
+- **Signalement des vulnérabilités :** voir `SECURITY.md`.
+- **Mises à jour des dépendances :** Dependabot est activé (`.github/dependabot.yml`).
+
+Le détail des derniers contrôles (formatage, linting, tests, audit des dépendances) figure dans le README principal.
+<!-- fff:quality:end -->
+
 ## Licence
 
 Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
